@@ -1,8 +1,9 @@
 ## IDEA 14 ##
 
-### 5.0.0.EAP-1 ###
-<sup>2014-08-26</sup>
+### 5.0.1 ###
+<sup>2015-03-30</sup>
 
+  * Project moved from google code to github
   * [#162](../issues/162) NoSuchMethodError in IntelliJ 14 EAP
 
 _branch from 4.1.1_
