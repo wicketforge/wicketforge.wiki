@@ -1,5 +1,10 @@
 ## IDEA 14 ##
 
+### 5.0.2 ###
+<sup>2016-02-21</sup>
+
+  * [#169](../issues/169) NoSuchFieldError in IntelliJ 16 EAP
+
 ### 5.0.1 ###
 <sup>2015-03-30</sup>
 
